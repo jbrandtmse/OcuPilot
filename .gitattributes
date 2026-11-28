@@ -3,3 +3,11 @@ _bmad-output/planning-artifacts/architecture/**/.memlog.md merge=union
 *.sh text eol=lf
 .githooks/** text eol=lf
 _bmad/scripts/*.sh text eol=lf
+
+# Left out of source archives (GitHub's downloads and the package Open Exchange publishes);
+# a git clone still carries everything. The product is module.xml, src and ui/dist.
+_bmad-output/** export-ignore
+_bmad/** export-ignore
+.claude/** export-ignore
+docs/** export-ignore
+logo/** export-ignore
